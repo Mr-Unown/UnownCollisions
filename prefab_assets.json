@@ -1,4 +1,105 @@
 {
   "Version": "1.0",
-  "assets": []
+  "assets": [
+    {
+      "export": 2,
+      "name": "ReadMe - Collisions"
+    },
+    {
+      "export": 2,
+      "name": "obj_conveyorBelt"
+    },
+    {
+      "export": 2,
+      "name": "obj_movingPlatform"
+    },
+    {
+      "export": 2,
+      "name": "obj_movingPlatform_attach"
+    },
+    {
+      "export": 2,
+      "name": "obj_movingPlatformTrigger"
+    },
+    {
+      "export": 2,
+      "name": "obj_parent_collision"
+    },
+    {
+      "export": 2,
+      "name": "obj_platform"
+    },
+    {
+      "export": 2,
+      "name": "obj_sidePlatform"
+    },
+    {
+      "export": 2,
+      "name": "obj_slope"
+    },
+    {
+      "export": 2,
+      "name": "obj_slopePlatform"
+    },
+    {
+      "export": 2,
+      "name": "obj_solid"
+    },
+    {
+      "export": 2,
+      "name": "scr_collisionExtraFunctions"
+    },
+    {
+      "export": 2,
+      "name": "scr_collisionFunctions"
+    },
+    {
+      "export": 2,
+      "name": "scr_collisionLibraryCollision"
+    },
+    {
+      "export": 2,
+      "name": "scr_collisionLibraryPhysics"
+    },
+    {
+      "export": 2,
+      "name": "spr_conveyorBelt"
+    },
+    {
+      "export": 2,
+      "name": "spr_movingPlatform"
+    },
+    {
+      "export": 2,
+      "name": "spr_movingPlatform_attachment"
+    },
+    {
+      "export": 2,
+      "name": "spr_movingPlatformTrigger"
+    },
+    {
+      "export": 2,
+      "name": "spr_pixel"
+    },
+    {
+      "export": 2,
+      "name": "spr_platform"
+    },
+    {
+      "export": 2,
+      "name": "spr_sidePlatform"
+    },
+    {
+      "export": 2,
+      "name": "spr_slope"
+    },
+    {
+      "export": 2,
+      "name": "spr_slopePlatform"
+    },
+    {
+      "export": 2,
+      "name": "spr_solid"
+    }
+  ]
 }

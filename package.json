@@ -1,7 +1,7 @@
 {
   "name": "",
   "version": "3.0.0",
-  "description": "",
+  "description": "Prebuilt Collision for 2d Platformers. Made for Sugary Spire.",
   "files": [
     "UnownCollisionPack-3.0.0.yymps"
   ],
